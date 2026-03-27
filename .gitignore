@@ -1,0 +1,43 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and runtime state
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Ignore lab notebooks requested
+1_lab1.ipynb
+2_lab2.ipynb
+3_lab3.ipynb
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
